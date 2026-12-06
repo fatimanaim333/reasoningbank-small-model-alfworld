@@ -1,1 +1,1 @@
-"""ReasoningBank reimplementation (Fatima Naim, COE749 final project)."""
+"""ReasoningBank reimplementation (Fatima Naim, COE549 final project)."""
