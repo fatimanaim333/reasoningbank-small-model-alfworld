@@ -3,7 +3,7 @@
 **Self-judged labels and controlled label noise in ReasoningBank memory with a 4-bit Llama-3.1-8B agent on ALFWorld**
 
 Author: **Fatima Naim** (fatima.naim1015@gmail.com)
-COE749 Advanced Large Language Models, Final Project, December 2026
+COE549 Advanced Large Language Models, Final Project, December 2026
 
 This repository reimplements **ReasoningBank** (Ouyang et al., ICLR 2026), a memory method in which an LLM agent judges its own trajectories as successes or failures and distils up to three reusable strategy items from each, and tests it with a small open model. Because ALFWorld reports the true outcome of every task, the self-judge can be replaced by the true (oracle) label or by an oracle label flipped at a controlled rate. This isolates how much the method depends on the accuracy of its outcome labels.
 
