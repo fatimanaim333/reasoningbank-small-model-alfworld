@@ -1,0 +1,5 @@
+# Llama 3.1 8B Instruct (Ollama's default 4-bit build), with an 8k context window.
+# Ollama's default context is too short for ALFWorld prompts and would silently cut them off.
+#   ollama create llama8b-8k -f Modelfile
+FROM llama3.1:8b
+PARAMETER num_ctx 8192
